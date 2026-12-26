@@ -31,7 +31,6 @@ Not defended:
 ## Dependencies
 
 - The only runtime dependency is `pdf-lib` (^1.17.1). Development dependencies are limited to the toolchain listed in [STACK.md](STACK.md).
-- Dependabot opens weekly updates for npm packages and GitHub Actions.
 - Commit the generated `package-lock.json` so installs are reproducible.
 
 ## Code
